@@ -1,0 +1,20 @@
+[
+  {
+    "date": "2026-11-18",
+    "source": "Grok",
+    "rank": 1,
+    "opportunity_name": "n8n Invoice OCR to Airtable Agent",
+    "category": "n8n, Finance, AI Agents",
+    "short_description": "Automaatne arve skaneerimine OCR-iga, andmete ekstraheerimine ja Airtable/Notion sisestus n8n workflow'ga.",
+    "why_it_can_make_money": "Väikefirmad maksavad 50-200€/kuu raamatupidamise aja säästmise eest.",
+    "target_customer": "Väikefirmad, raamatupidajad, freelancereid",
+    "tools_needed": "n8n, Google Vision OCR või local Tesseract, Airtable/Notion, Gmail/Outlook",
+    "first_24h_test": "Seadista n8n webhook, üks arve upload, OCR extract, Airtable row create. Testi 5 arvet.",
+    "monetization": "49€/kuu SaaS või 299€ setup + 99€/kuu",
+    "estimated_effort": "Low",
+    "risk_level": "Low",
+    "recommended_agent": "n8n-workflow-builder + godmode-task",
+    "next_action": "Loo n8n template ja testi 1 kliendiga",
+    "airtable_status": "new"
+  }
+]
